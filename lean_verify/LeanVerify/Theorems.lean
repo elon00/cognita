@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms cognita_reentrancy_blocked
+#print axioms cognita_underpaid_rejected
+#print axioms cognita_zero_owner_rejected
+#print axioms cognita_mint_preserves_cap
+#print axioms cognita_mint_conserves_supply_diff
+end LeanVerify
